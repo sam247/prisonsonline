@@ -999,5 +999,38 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:HM_Prison_Frankland_-_geograph.org.uk_-_8016031.jpg",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "caption": "Perimeter wall of HM Prison Frankland, County Durham, in 2025."
+  },
+  "hmp-lewes": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Lewes_Prison_geograph-5583408-by-Jim-Osley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Jim Osley",
+    "licence": "CC BY-SA 2.0",
+    "alt": "Victorian flint and red-brick frontage of HMP Lewes on Brighton Road, Lewes, East Sussex",
+    "author": "Jim Osley",
+    "title": "Lewes Prison geograph-5583408-by-Jim-Osley",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lewes_Prison_geograph-5583408-by-Jim-Osley.jpg",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "caption": "Frontage of HM Prison Lewes, East Sussex, in 2017."
+  },
+  "hmp-highpoint": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Main_entrance%2C_HM_Prison_Highpoint_-_geograph.org.uk_-_2483601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Roger Cornfoot",
+    "licence": "CC BY-SA 2.0",
+    "alt": "Main entrance gate, perimeter fence and HMP Highpoint (North) sign at the prison near Newmarket, Suffolk",
+    "author": "Roger Cornfoot",
+    "title": "Main entrance, HM Prison Highpoint - geograph.org.uk - 2483601",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Main_entrance,_HM_Prison_Highpoint_-_geograph.org.uk_-_2483601.jpg",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "caption": "Main entrance of HM Prison Highpoint, Suffolk, in 2011."
+  },
+  "hmp-littlehey": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/HM_Prison_Littlehey_-_geograph.org.uk_-_5341523.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "credit": "Chris Morgan",
+    "licence": "CC BY-SA 2.0",
+    "alt": "Buff-brick gatehouse and main building of HMP Littlehey at Perry, Cambridgeshire",
+    "author": "Chris Morgan",
+    "title": "HM Prison Littlehey - geograph.org.uk - 5341523",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HM_Prison_Littlehey_-_geograph.org.uk_-_5341523.jpg",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "caption": "Gatehouse of HM Prison Littlehey, Cambridgeshire, in 2017."
   }
 }
